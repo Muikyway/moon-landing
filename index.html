@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>嫦娥四号：月背之旅</title>
+<link rel="icon" href="data:,">
+<style>
+  @font-face { font-family: "CN"; src: url("fonts/cn-100-900.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  #stage { position: relative; overflow: hidden; background: #000; }
+  canvas#c { display: block; position: absolute; left: 0; top: 0; }
+  #ui { position: absolute; left: 0; top: 0; pointer-events: none; font-family: "CN", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif; color: #fff; }
+  #ui * { position: absolute; white-space: nowrap; }
+  #fade { position: absolute; left: 0; top: 0; background: #000; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="c"></canvas>
+  <div id="ui"><div id="fade"></div></div>
+</div>
+<script type="importmap">
+{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

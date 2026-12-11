@@ -1,0 +1,22 @@
+# 依赖
+node_modules/
+
+# 渲染产物（成片体积远超 GitHub 单文件 100MB 限制，不入库）
+out/
+*.mp4
+!docs/preview.mp4
+
+# 审片静帧与联系表（本地留存，不入库）
+qa/
+
+# 配乐：合成后的 wav 不入库；仅保留可复现的原始曲目
+audio/*.wav
+audio/candidates/*
+!audio/candidates/Voltaic.mp3
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
