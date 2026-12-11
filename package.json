@@ -1,5 +1,5 @@
 {
-  "name": "chang-e-4-moon-landing",
+  "name": "moon-landing",
   "version": "1.0.0",
   "private": true,
   "description": "《嫦娥四号：月背之旅》— 120s 科普动画短片，Three.js + WebGL 代码离线逐帧渲染",
